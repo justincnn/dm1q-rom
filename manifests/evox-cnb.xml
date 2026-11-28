@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- dm1q (Galaxy S23, SM-S911x) Evolution X 11.x = Android 16 (LOS 23.2 base)
+       Trees: Evolution-X-Devices org (EvoX keeps its own trees; PhhIms included 2026-06)
+       GMS: baked into EvoX (WITH_GMS=true default); no MindTheGapps sideload needed -->
+  <project name="Evolution-X-Devices/device_samsung_dm1q" path="device/samsung/dm1q" remote="github" revision="bka" />
+  <project name="Evolution-X-Devices/device_samsung_sm8550-common" path="device/samsung/sm8550-common" remote="github" revision="bka" />
+  <project name="Evolution-X-Devices/kernel_samsung_sm8550" path="kernel/samsung/sm8550" remote="github" revision="bka" />
+  <project name="Evolution-X-Devices/vendor_samsung_dm1q" path="vendor/samsung/dm1q" remote="github" revision="bka" />
+  <project name="Evolution-X-Devices/vendor_samsung_sm8550-common" path="vendor/samsung/sm8550-common" remote="github" revision="bka" />
+</manifest>
